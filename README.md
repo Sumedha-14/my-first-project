@@ -10,45 +10,19 @@ This project is an AI-powered Malware Detection System developed using:
 - C++
 - Cybersecurity Concepts
 
-The system allows users to upload suspicious files and performs:
+## Project Structure
 
-- Signature-based detection
-- Machine Learning prediction
-- Feature extraction
-- Threat reporting
-
----
-
-## Features
-
-- File Upload System
-- SHA256 Hash Detection
-- Random Forest ML Model
-- Malware Classification
-- Dashboard Interface
-- Report Generation
-
----
+- `backend/` – Backend application files
+- `cpp_modules/` – C++ modules
 
 ## Technologies Used
 
 - Python
 - Flask
-- Pandas
-- Scikit-Learn
+- Machine Learning
 - C++
-- HTML
-- CSS
-- JavaScript
+- Git and GitHub
 
----
+## Objective
 
-## Project Structure
-
-```text id="rd7"
-backend/
-frontend/
-dataset/
-uploads/
-reports/
-cpp_modules/
+The objective of this project is to detect and analyse potentially malicious files using machine learning techniques and cybersecurity analysis.
