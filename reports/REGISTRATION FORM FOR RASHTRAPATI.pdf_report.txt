@@ -1,0 +1,29 @@
+
+
+========== MALWARE SCAN REPORT ==========
+
+Scan Time:
+2026-08-04 00:34:41
+
+-----------------------------------------
+
+File Name:
+REGISTRATION FORM FOR RASHTRAPATI.pdf
+
+-----------------------------------------
+
+Signature Detection:
+Safe File
+
+-----------------------------------------
+
+File Hash:
+27163af79e0212cc2ef1927059e3833a6ac581396a9a5cb07ac4f6580bc808d0
+
+-----------------------------------------
+
+Machine Learning Prediction:
+5
+
+=========================================
+

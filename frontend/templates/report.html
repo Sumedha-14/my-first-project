@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>
+        Malware Report
+    </title>
+
+</head>
+
+<body>
+
+<h1>
+    Malware Scan Report
+</h1>
+
+<hr>
+
+<h2>
+    File Details
+</h2>
+
+<p>
+    <strong>File Name:</strong>
+
+    {{ report.filename }}
+</p>
+
+<hr>
+
+<h2>
+    Signature Detection
+</h2>
+
+<p>
+    <strong>Result:</strong>
+
+    {{ report.signature_scan.result }}
+</p>
+
+<p>
+    <strong>Hash:</strong>
+
+    {{ report.signature_scan.hash }}
+</p>
+
+<hr>
+
+<h2>
+    ML Prediction
+</h2>
+
+<p>
+    <strong>Prediction:</strong>
+
+    {{ report.ml_prediction }}
+</p>
+
+<hr>
+
+<h2>
+    Report Location
+</h2>
+
+<p>
+    {{ report.report_path }}
+</p>
+
+</body>
+
+</html>
+

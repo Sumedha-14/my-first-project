@@ -1,0 +1,29 @@
+
+
+========== MALWARE SCAN REPORT ==========
+
+Scan Time:
+2026-05-28 22:49:08
+
+-----------------------------------------
+
+File Name:
+formal picture.jpeg
+
+-----------------------------------------
+
+Signature Detection:
+Safe File
+
+-----------------------------------------
+
+File Hash:
+49a8dd8af0cfb29f7370fc3cfe55a1a33182088d1e7ea031a998153eda608aad
+
+-----------------------------------------
+
+Machine Learning Prediction:
+Ransomware
+
+=========================================
+

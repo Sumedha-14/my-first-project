@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>
+        Dashboard
+    </title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>
+        Malware Detection Dashboard
+    </h1>
+
+    <div class="card">
+
+        <h2>Total Scans</h2>
+
+        <p>120</p>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Threats Detected</h2>
+
+        <p>35</p>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Safe Files</h2>
+
+        <p>85</p>
+
+    </div>
+
+    <a href="/upload">
+        Scan New File
+    </a>
+
+</div>
+
+</body>
+
+</html>
